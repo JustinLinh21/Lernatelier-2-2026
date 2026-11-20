@@ -130,6 +130,7 @@ Heute habe ich alle drei Ziele erreicht. Mit "The Farmer Was Replaced" habe ich 
 
 - [ ] Weiter mit The Farmer was Replaced zum Python üben 2h
 - [ ] Coddy.tech C# übungen
+- [ ] einer ÖV-Abfahrtsanzeige mit der Schweizer ÖV-API
 - [ ] Tagesplanung für nächstes mal
 
 #### Tagesreflexion
