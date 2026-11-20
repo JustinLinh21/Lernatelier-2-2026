@@ -118,20 +118,19 @@ Heute lief die Hero Section besser als erwartet, weil ich die Grundstruktur von 
 
 ### Planung 20.11.2026
 
-- [ ] coddy.tech: C# Kapitel 3 und Python Kapitel 3 abschliessen, mindestens 2 Prüfungen lösen
-- [ ] Portfolio-Webseite: Abschnitte "Über mich" und "Projekte" erstellen und mit den GitHub-Repos verlinken, danach pushen
-- [ ] Python-Übung: Ein kleines Projekt programmieren (z. B. Zahlenraten oder To-do-Liste im Terminal) und im Repo ablegen
+- [x] The Farmer was replaced zum Python lernen 2h fortschritt
+- [x] Portfolio-Webseite: Abschnitte "Über mich" und "Projekte" erstellen und mit den GitHub-Repos verlinken, danach pushen
+- [x] Ein Pokemon Quiz Game erstellen und studieren
 
 #### Tagesreflexion
 
-...
-
+Heute habe ich alle drei Ziele erreicht. Mit "The Farmer Was Replaced" habe ich zwei Stunden Python geübt und bin gut vorwärtsgekommen. Bei der Portfolio-Webseite habe ich die Abschnitte «Über mich» und «Projekte» fertig gemacht, mit meinen GitHub-Repos verlinkt und alles gepusht. Ausserdem habe ich ein Pokémon-Quiz-Game erstellt und den Code angeschaut, um zu verstehen, wie es funktioniert.
 
 ### Planung 27.11.2026
 
-- [ ]
-- [ ]
-- [ ]
+- [ ] Weiter mit The Farmer was Replaced zum Python üben 2h
+- [ ] Coddy.tech C# übungen
+- [ ] Tagesplanung für nächstes mal
 
 #### Tagesreflexion
 
