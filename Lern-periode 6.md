@@ -128,21 +128,22 @@ Heute habe ich alle drei Ziele erreicht. Mit "The Farmer Was Replaced" habe ich 
 
 ### Planung 27.11.2026
 
-- [ ] Weiter mit The Farmer was Replaced zum Python üben 2h
-- [ ] Coddy.tech C# übungen
-- [ ] einer ÖV-Abfahrtsanzeige mit der Schweizer ÖV-API
-- [ ] Tagesplanung für nächstes mal
+- [x] Weiter mit The Farmer was Replaced zum Python üben 2h
+- [x] Coddy.tech C# übungen
+- [x] Modul 346 reflektieren
+- [x] Tagesplanung für nächstes mal
 
 #### Tagesreflexion
 
-...
-
+Heute habe ich sehr viel bei The Farmer Was Replaced gearbeitet und dabei meine Python-Kenntnisse verbessert. Zudem habe ich auf Coddy.tech weitere C#-Übungen gelöst und Konstruktoren angeschaut und trainiert. Durch die Aufgaben konnte ich mein logisches Denken sowie meine Programmierfähigkeiten weiter stärken.
+Für das nächste Mal möchte ich mit der ÖV-Abfahrtsanzeige unter Verwendung der Schweizer ÖV-API beginnen und meine bisherigen Kenntnisse praktisch anwenden.
 
 ### Planung 04.12.2026
 
-- [ ]
-- [ ]
-- [ ]
+- [ ] Weiter mit The Farmer was Replaced zum Python üben 2h
+- [ ] coddy.tech c#
+- [ ] einer ÖV-Abfahrtsanzeige mit der Schweizer ÖV-API
+- [ ] Tagesplanung für nächstes mal
 
 #### Tagesreflexion
 
