@@ -140,21 +140,20 @@ Für das nächste Mal möchte ich mit der ÖV-Abfahrtsanzeige unter Verwendung d
 
 ### Planung 04.12.2026
 
-- [ ] Weiter mit The Farmer was Replaced zum Python üben 2h
-- [ ] coddy.tech c#
-- [ ] einer ÖV-Abfahrtsanzeige mit der Schweizer ÖV-API
-- [ ] Tagesplanung für nächstes mal
+- [x] Weiter mit The Farmer was Replaced zum Python üben 2h
+- [x] coddy.tech c#
+- [x] einer ÖV-Abfahrtsanzeige mit der Schweizer ÖV-API
+- [x] Tagesplanung für nächstes mal
 
 #### Tagesreflexion
 
-...
-
+Heute habe ich weiter mit The Farmer Was Replaced Python geübt und Fortschritte gemacht. Ausserdem habe ich mich mit C# auf Coddy.tech beschäftigt und an der ÖV-Abfahrtsanzeige mit der Schweizer ÖV-API gearbeitet. Dabei konnte ich mein bisheriges Wissen praktisch anwenden.
 
 ### Planung 11.12.2026
 
-- [ ]
-- [ ]
-- [ ]
+- [ ] Weiter mit The Farmer Was Replaced Python üben
+- [ ] C# OOP-Übungen auf Coddy.tech lösen
+- [ ] ÖV-Abfahrtsanzeige mit der Schweizer ÖV-API weiterentwickeln
 
 #### Tagesreflexion
 
