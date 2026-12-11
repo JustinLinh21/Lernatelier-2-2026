@@ -154,6 +154,7 @@ Heute habe ich weiter mit The Farmer Was Replaced Python geübt und Fortschritte
 - [ ] Weiter mit The Farmer Was Replaced Python üben
 - [ ] C# OOP-Übungen auf Coddy.tech lösen
 - [ ] ÖV-Abfahrtsanzeige mit der Schweizer ÖV-API weiterentwickeln
+- [ ] AI Videos generieren und mindestens einen auf Youtube Shorts oder TikTok publishen
 
 #### Tagesreflexion
 
