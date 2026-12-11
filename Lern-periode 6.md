@@ -151,21 +151,22 @@ Heute habe ich weiter mit The Farmer Was Replaced Python geübt und Fortschritte
 
 ### Planung 11.12.2026
 
-- [ ] Weiter mit The Farmer Was Replaced Python üben
-- [ ] C# OOP-Übungen auf Coddy.tech lösen
-- [ ] ÖV-Abfahrtsanzeige mit der Schweizer ÖV-API weiterentwickeln
-- [ ] AI Videos generieren und mindestens einen auf Youtube Shorts oder TikTok publishen
+- [x] Weiter mit The Farmer Was Replaced Python üben
+- [x] C# OOP-Übungen auf Coddy.tech lösen
+- [x] ÖV-Abfahrtsanzeige mit der Schweizer ÖV-API weiterentwickeln
+- [x] AI Videos generieren und mindestens einen auf Youtube Shorts oder TikTok publishen
 
 #### Tagesreflexion
 
-...
+Heute habe ich alle Aufgaben erledigt: Python mit The Farmer Was Replaced, C#-OOP auf Coddy.tech, meine ÖV-Abfahrtsanzeige und ein AI-Video veröffentlicht. Der Tag war produktiv und abwechslungsreich.
 
+Ziele fürs nächste Mal: Fortschritte konkreter notieren, ein neues Feature für die ÖV-Anzeige fertigstellen und schwierigere OOP-Übungen lösen.
 
 ### Planung 18.12.2026
 
-- [ ]
-- [ ]
-- [ ]
+- [ ] Neues Feature für die ÖV-Abfahrtsanzeige fertigstellen (Verspätungen anzeigen)
+- [ ] Schwierigere C#-OOP-Übungen auf Coddy.tech lösen (Interfaces, Polymorphismus)
+- [ ] Noch mehr videos veröffentlichen und viele Aufrufe, Likes und abos bekommen.
 
 #### Tagesreflexion
 
